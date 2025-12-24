@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    .fun-fact {
+      margin-top: 15px;
+      font-style: italic;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Hello, I'm <span id="name">Nischal Thapa</span> 👋</h1>
+
+    <p>
+      I am a student who enjoys learning new things, especially technology and creativity.
+    </p>
+
+    <h3>My Hobbies</h3>
+    <ul>
+      <li>Coding</li>
+      <li>Gaming</li>
+      <li>Listening to music</li>
+      <li>Learning new skills</li>
+    </ul>
+
+    <h3>My Goal</h3>
+    <p id="goal">
+      To become better at programming and build cool projects.
+    </p>
+
+    <button onclick="showFunFact()">Click for a Fun Fact</button>
+
+    <p class="fun-fact" id="funFact"></p>
+  </div>
+
+  <script>
+    function showFunFact() {
+      const facts = [
+        "I like learning JavaScript!",
+        "I enjoy building websites.",
+        "I am curious about how technology works.",
+        "I want to create my own apps someday."
+      ];
+
+      const randomFact = facts[Math.floor(Math.random() * facts.length)];
+      document.getElementById("funFact").textContent = randomFact;
+    }
+  </script>
+
+</body>
+</html>
